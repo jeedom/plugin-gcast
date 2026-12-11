@@ -1,53 +1,50 @@
 {
-    "plugins\/gcast\/desktop\/php\/gcast.php": {
-        "401 - Accès non autorisé": "401 - Acesso não autorizado",
-        "Gestion": "Gestão",
-        "Ajouter": "Adicionar",
-        "Santé": "Saúde",
-        "Mes gcasts": "Meus gcasts",
-        "Rechercher": "Pesquisa",
-        "Configuration avancée": "Configuração avançada",
-        "Dupliquer": "Duplicar",
-        "Sauvegarder": "Salvar",
-        "Supprimer": "Remover",
-        "Equipement": "Equipamento",
-        "Commandes": "Comandos",
-        "Nom de l'équipement": "Nome de equipamentos",
-        "Objet parent": "Objeto pai",
-        "Aucun": "Nemhum",
-        "Catégorie": "Categoria",
-        "Activer": "Ativar",
-        "Visible": "Visivél",
-        "Adresse IP": "Endereço IP",
-        "URL de retour": "URL de retorno",
-        "Nom": "Nome",
-        "Options": "Opções",
-        "Action": "Ação"
-    },
-    "plugins\/gcast\/desktop\/js\/gcast.js": {
-        "Santé Xee": "Health Xee",
-        "Historiser": "Historicizar",
-        "Tester": "Teste"
+    "plugins\/gcast\/core\/class\/gcast.class.php": {
+        "Application en cours": "Aplicativo em andamento",
+        "Désactiver muet": "Desativar mudo",
+        "Erreur sur la commande : ": "Erro no comando:",
+        "Muet": "Silenciar",
+        "Muet status": "Status mudo",
+        "Niveau du volume": "Nível de volume",
+        "Parle": "Fala",
+        "Phrase": "Sentença",
+        "Rafraichir": "Legal",
+        "Status": "Status",
+        "Stop": "Parar",
+        "Volume": "Volume"
     },
     "plugins\/gcast\/core\/php\/gcastApi.php": {
         "Clef API non valide, vous n\\'êtes pas autorisé à effectuer cette action (gcast)": "Chave da API inválida, você não está autorizado a executar esta ação (gcast)",
         "Id inconnu : ": "ID desconhecido:"
     },
-    "plugins\/gcast\/core\/class\/gcast.class.php": {
-        "Rafraichir": "Legal",
-        "Parle": "Fala",
-        "Phrase": "Sentença",
-        "Volume": "Volume",
-        "Muet status": "Status mudo",
-        "Muet": "Silenciar",
-        "Désactiver muet": "Desativar mudo",
-        "Application en cours": "Aplicativo em andamento",
-        "Status": "Status",
-        "Niveau du volume": "Nível de volume",
-        "Stop": "Parar",
-        "Erreur sur la commande : ": "Erro no comando:"
+    "plugins\/gcast\/desktop\/js\/gcast.js": {
+        "Historiser": "Historicizar",
+        "Santé Xee": "Health Xee",
+        "Tester": "Teste"
     },
-    "info.json": {
-        "Plugin permettant de faire parler un device CAST. Il permet aussi de régler le volume. En usage combiné avec un Google home il permet de faire le pont avec les interactions et d'avoir un retour vocal, il permet aussi d'utiliser la fonction ask.": "Plug-in que permite que um dispositivo CAST fale. Também permite ajustar o volume. Quando usado em combinação com uma página inicial do Google, ele permite que você interaja com interações e tenha feedback por voz, além de usar a função de solicitação"
+    "plugins\/gcast\/desktop\/php\/gcast.php": {
+        "401 - Accès non autorisé": "401 - Acesso não autorizado",
+        "Action": "Ação",
+        "Activer": "Ativar",
+        "Adresse IP": "Endereço IP",
+        "Ajouter": "Adicionar",
+        "Aucun": "Nemhum",
+        "Catégorie": "Categoria",
+        "Commandes": "Comandos",
+        "Configuration avancée": "Configuração avançada",
+        "Dupliquer": "Duplicar",
+        "Equipement": "Equipamento",
+        "Gestion": "Gestão",
+        "Mes gcasts": "Meus gcasts",
+        "Nom": "Nome",
+        "Nom de l'équipement": "Nome de equipamentos",
+        "Objet parent": "Objeto pai",
+        "Options": "Opções",
+        "Rechercher": "Pesquisa",
+        "Santé": "Saúde",
+        "Sauvegarder": "Salvar",
+        "Supprimer": "Remover",
+        "URL de retour": "URL de retorno",
+        "Visible": "Visivél"
     }
 }
