@@ -13,8 +13,8 @@
 	"author": "Jeedom SAS",
 	"require": "4.2",
 	"category": "communication",
-	"changelog": "https://doc.jeedom.com/#language#/plugins/communication/gcast/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/communication/gcast/",
+	"changelog": "https://doc.jeedom.com/plugins/communication/gcast/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/communication/gcast/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -32,6 +32,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/communication/gcast/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/communication/gcast/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/communication/gcast/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/communication/gcast/beta/#language#/"
 }
